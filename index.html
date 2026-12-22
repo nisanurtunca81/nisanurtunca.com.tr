@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rüya tabirleri | Rüya Atlası</title>
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <meta
+      name="description"
+      content="Rüyanda gördüğün sembolleri ara. A’dan Z’ye 100 rüya tabiri ve 200 farklı sahne için yorumları keşfet."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="./index.html"
+          ><svg width="38" height="38" viewBox="0 0 50 48" fill="currentColor">
+            <path
+              d="M26 1A23 23 0 1 0 46 35A21 21 0 0 1 26 1M34 7Q35 20 46 21Q35 22 34 35Q33 22 22 21Q33 20 34 7"
+            /></svg
+          >Rüya Atlası</a
+        >
+        <nav>
+          <a href="./index.html">Ana Sayfa</a
+          ><a href="./index.html#sozluk">A–Z Tabirler</a
+          ><a href="./index.html#kategoriler">Kategoriler</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <h1>Rüyanda <i>ne gördün?</i></h1>
+          <p>Bir kelime ya da rüyandan hatırladığın bir sahne ara.</p>
+          <form id="search" role="search" autocomplete="off">
+            <div class="field">
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+              >
+                <circle cx="10" cy="10" r="8" />
+                <path d="M16 16L23 23" /></svg
+              ><input
+                id="q"
+                type="search"
+                aria-label="Rüya tabiri ara"
+                maxlength="250"
+                placeholder="Örn. Rüyada yılan görmek"
+                aria-controls="tips"
+              /><button>Ara</button>
+            </div>
+            <div id="tips" hidden></div>
+          </form>
+          <div class="quick">
+            <a href="tabir/yilan.html">Yılan</a
+            ><a href="tabir/deniz.html">Deniz</a
+            ><a href="tabir/eski-sevgili.html">Eski sevgili</a
+            ><a href="tabir/altin.html">Altın</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap content" id="results" hidden>
+        <div class="row">
+          <h2 id="label" aria-live="polite"></h2>
+          <a href="index.html">Temizle</a>
+        </div>
+        <div id="list"></div>
+        <p id="external"></p>
+      </section>
+      <section class="wrap content" id="popular">
+        <div class="row">
+          <h2>Öne çıkan tabirler</h2>
+          <a href="#sozluk">Tümünü gör ›</a>
+        </div>
+        <div class="grid">
+          <a class="card" href="tabir/ucmak.html"
+            ><div style="background-position: 1% 16%"></div>
+            <small>Olaylar</small>
+            <h3>Rüyada uçmak</h3>
+            <p>
+              Gökyüzünde rahatça süzülmek özgürlük arzusunu çağrıştırabilir.
+              İnemediğini fark etmek ise uzaklaştığın bir şeye geri dönme
+              kaygısını düşündürebilir.
+            </p></a
+          ><a class="card" href="tabir/orman.html"
+            ><div style="background-position: 1% 68%"></div>
+            <small>Doğa</small>
+            <h3>Rüyada orman görmek</h3>
+            <p>
+              Sık ağaçların arasındaki patika, seçeneklerin çok olduğu bir
+              dönemi anlatabilir. Sessizliğin iyi gelmesi yalnız kalma arzusunu
+              öne çıkarır.
+            </p></a
+          ><a class="card" href="tabir/kapi.html"
+            ><div style="background-position: 99% 84%"></div>
+            <small>Nesneler</small>
+            <h3>Rüyada kapı görmek</h3>
+            <p>
+              Açılan kapı yeni bir seçeneği, içeriden kilitlediğin kapı ise
+              mahremiyet ihtiyacını çağrıştırabilir.
+            </p></a
+          >
+        </div>
+      </section>
+      <section class="wrap content" id="kategoriler">
+        <h2>Kategoriler</h2>
+        <div id="cats" class="filters"></div>
+      </section>
+      <section class="wrap content" id="sozluk">
+        <h2>A’dan Z’ye rüya tabirleri</h2>
+        <div id="letters" class="filters"></div>
+        <div id="directory">
+          <a href="tabir/deniz.html">Rüyada deniz görmek</a
+          ><a href="tabir/su.html">Rüyada su görmek</a
+          ><a href="tabir/yagmur.html">Rüyada yağmur görmek</a
+          ><a href="tabir/orman.html">Rüyada orman görmek</a
+          ><a href="tabir/dag.html">Rüyada dağ görmek</a
+          ><a href="tabir/kar.html">Rüyada kar görmek</a
+          ><a href="tabir/ates.html">Rüyada ateş görmek</a
+          ><a href="tabir/ay.html">Rüyada ay görmek</a
+          ><a href="tabir/yildiz.html">Rüyada yıldız görmek</a
+          ><a href="tabir/cicek.html">Rüyada çiçek görmek</a
+          ><a href="tabir/yilan.html">Rüyada yılan görmek</a
+          ><a href="tabir/kedi.html">Rüyada kedi görmek</a
+          ><a href="tabir/kopek.html">Rüyada köpek görmek</a
+          ><a href="tabir/balik.html">Rüyada balık görmek</a
+          ><a href="tabir/balina.html">Rüyada balina görmek</a
+          ><a href="tabir/kus.html">Rüyada kuş görmek</a
+          ><a href="tabir/at.html">Rüyada at görmek</a
+          ><a href="tabir/kelebek.html">Rüyada kelebek görmek</a
+          ><a href="tabir/ev.html">Rüyada ev görmek</a
+          ><a href="tabir/okul.html">Rüyada okul görmek</a
+          ><a href="tabir/yol.html">Rüyada yol görmek</a
+          ><a href="tabir/kopru.html">Rüyada köprü görmek</a
+          ><a href="tabir/merdiven.html">Rüyada merdiven görmek</a
+          ><a href="tabir/bahce.html">Rüyada bahçe görmek</a
+          ><a href="tabir/hastane.html">Rüyada hastane görmek</a
+          ><a href="tabir/kapi.html">Rüyada kapı görmek</a
+          ><a href="tabir/anahtar.html">Rüyada anahtar görmek</a
+          ><a href="tabir/ayna.html">Rüyada ayna görmek</a
+          ><a href="tabir/para.html">Rüyada para görmek</a
+          ><a href="tabir/altin.html">Rüyada altın görmek</a
+          ><a href="tabir/yuzuk.html">Rüyada yüzük görmek</a
+          ><a href="tabir/araba.html">Rüyada araba görmek</a
+          ><a href="tabir/tren.html">Rüyada tren görmek</a
+          ><a href="tabir/telefon.html">Rüyada telefon görmek</a
+          ><a href="tabir/ucmak.html">Rüyada uçmak</a
+          ><a href="tabir/dusmek.html">Rüyada düşmek</a
+          ><a href="tabir/kaybolmak.html">Rüyada kaybolmak</a
+          ><a href="tabir/kovalanmak.html">Rüyada kovalanmak</a
+          ><a href="tabir/yuzmek.html">Rüyada yüzmek</a
+          ><a href="tabir/sinav.html">Rüyada sınava girmek</a
+          ><a href="tabir/dugun.html">Rüyada düğün görmek</a
+          ><a href="tabir/bebek.html">Rüyada bebek görmek</a
+          ><a href="tabir/dis-dokulmesi.html">Rüyada diş dökülmesi</a
+          ><a href="tabir/aglamak.html">Rüyada ağlamak</a
+          ><a href="tabir/anne.html">Rüyada anne görmek</a
+          ><a href="tabir/baba.html">Rüyada baba görmek</a
+          ><a href="tabir/kardes.html">Rüyada kardeş görmek</a
+          ><a href="tabir/arkadas.html">Rüyada arkadaş görmek</a
+          ><a href="tabir/eski-sevgili.html">Rüyada eski sevgiliyi görmek</a
+          ><a href="tabir/sevgili.html">Rüyada sevgili görmek</a
+          ><a href="tabir/cocuk.html">Rüyada çocuk görmek</a
+          ><a href="tabir/olmus-bir-yakin.html"
+            >Rüyada ölmüş bir yakınını görmek</a
+          ><a href="tabir/ogretmen.html">Rüyada öğretmen görmek</a
+          ><a href="tabir/yabanci-biri.html">Rüyada yabancı birini görmek</a
+          ><a href="tabir/aslan.html">Rüyada aslan görmek</a
+          ><a href="tabir/kurt.html">Rüyada kurt görmek</a
+          ><a href="tabir/orumcek.html">Rüyada örümcek görmek</a
+          ><a href="tabir/akrep.html">Rüyada akrep görmek</a
+          ><a href="tabir/fare.html">Rüyada fare görmek</a
+          ><a href="tabir/tavsan.html">Rüyada tavşan görmek</a
+          ><a href="tabir/ari.html">Rüyada arı görmek</a
+          ><a href="tabir/kaplumbaga.html">Rüyada kaplumbağa görmek</a
+          ><a href="tabir/inek.html">Rüyada inek görmek</a
+          ><a href="tabir/koyun.html">Rüyada koyun görmek</a
+          ><a href="tabir/deprem.html">Rüyada deprem olduğunu görmek</a
+          ><a href="tabir/sel.html">Rüyada sel görmek</a
+          ><a href="tabir/nehir.html">Rüyada nehir görmek</a
+          ><a href="tabir/gol.html">Rüyada göl görmek</a
+          ><a href="tabir/gunes.html">Rüyada güneş görmek</a
+          ><a href="tabir/agac.html">Rüyada ağaç görmek</a
+          ><a href="tabir/gul.html">Rüyada gül görmek</a
+          ><a href="tabir/toprak.html">Rüyada toprak görmek</a
+          ><a href="tabir/firtina.html">Rüyada fırtına görmek</a
+          ><a href="tabir/gokkusagi.html">Rüyada gökkuşağı görmek</a
+          ><a href="tabir/olum.html">Rüyada ölüm ne anlama gelir?</a
+          ><a href="tabir/hamilelik.html">Rüyada hamile olduğunu görmek</a
+          ><a href="tabir/dogum.html">Rüyada doğum yapmak</a
+          ><a href="tabir/evlenmek.html">Rüyada evlenmek</a
+          ><a href="tabir/kavga-etmek.html">Rüyada kavga etmek</a
+          ><a href="tabir/kacmak.html">Rüyada kaçmak</a
+          ><a href="tabir/kosmak.html">Rüyada koşmak</a
+          ><a href="tabir/sarilmak.html">Rüyada sarılmak</a
+          ><a href="tabir/opusmek.html">Rüyada öpüşmek</a
+          ><a href="tabir/sac-kestirmek.html">Rüyada saç kestirmek</a
+          ><a href="tabir/gelinlik.html">Rüyada gelinlik görmek</a
+          ><a href="tabir/ayakkabi.html">Rüyada ayakkabı görmek</a
+          ><a href="tabir/saat.html">Rüyada saat görmek</a
+          ><a href="tabir/kitap.html">Rüyada kitap görmek</a
+          ><a href="tabir/ekmek.html">Rüyada ekmek görmek</a
+          ><a href="tabir/yemek.html">Rüyada yemek yemek</a
+          ><a href="tabir/elma.html">Rüyada elma görmek</a
+          ><a href="tabir/ucak.html">Rüyada uçak görmek</a
+          ><a href="tabir/gemi.html">Rüyada gemi görmek</a
+          ><a href="tabir/otobus.html">Rüyada otobüs görmek</a
+          ><a href="tabir/cami.html">Rüyada cami görmek</a
+          ><a href="tabir/mezarlik.html">Rüyada mezarlık görmek</a
+          ><a href="tabir/asansor.html">Rüyada asansör görmek</a
+          ><a href="tabir/bina.html">Rüyada bina görmek</a
+          ><a href="tabir/koy.html">Rüyada köy görmek</a
+          ><a href="tabir/sehir.html">Rüyada şehir görmek</a>
+        </div>
+        <p class="note">
+          Rüya tabirleri olası çağrışımları anlatır. Geleceğe dair kesin bilgi
+          vermez.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap bar">
+        <a href="./index.html">☾ &nbsp;Rüya Atlası</a>
+        <div class="signature"><em>Nisanur Tunca</em></div>
+        <div>
+          <button onclick="document.getElementById('info').showModal()">
+            Hakkında</button
+          ><button onclick="document.getElementById('privacy').showModal()">
+            Gizlilik
+          </button>
+        </div>
+      </div>
+    </footer>
+    <dialog id="info">
+      <h2>Rüya Atlası</h2>
+      <p>
+        100 sembol ve 200 sahne içeren Türkçe rüya tabirleri sözlüğü. Yorumlar
+        olası kişisel çağrışımları anlatır. Bilimsel tanı, dinî hüküm veya
+        gelecek tahmini değildir.
+      </p>
+      <form method="dialog"><button>Kapat</button></form>
+    </dialog>
+    <dialog id="privacy">
+      <h2>Gizlilik</h2>
+      <p>
+        Arama bu cihazda çalışır. Site bir hesap ya da arama kaydı oluşturmaz.
+        Tarayıcın ziyaret ettiğin sayfaları geçmişinde tutabilir. Google
+        bağlantısına tıklarsan arama ifaden Google’a gönderilir.
+      </p>
+      <form method="dialog"><button>Kapat</button></form>
+    </dialog>
+    <script src="sozluk.js"></script>
+    <script src="arama.js"></script>
+  </body>
+</html>
